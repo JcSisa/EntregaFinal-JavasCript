@@ -1,0 +1,11 @@
+.btn.btn-success{
+    background-color: #2872a7;
+    border-color: #215d94;
+    color: white;
+}
+
+.btn.btn-warning{
+    background-color: #e04522;
+    border-color: #ca2121;
+    color: white;
+}   
